@@ -1,4 +1,4 @@
-# GDBFromVim
+# utils
 This pluging lets you debug your applications with gdb from vim, there is no
 need to open a gdb instance like other plugins do.
 Gdbfromvim relies on gdblib which spawns its own gdb instance.
@@ -61,7 +61,7 @@ GdbFromVim is licensed under a GPL2 license. For more details see the LICENSE fi
 
 ## Bugs
 If you find a bug please let me know by opening an issue at:
-https://github.com/skibyte/gdb-from-vim/issues
+https://github.com/skibyte/utils/issues
 
 ## Credits
 **Author:** Fernando Castillo skibyte@gmail.com
