@@ -1,4 +1,4 @@
-# utils
+# YACR
 This pluging lets you debug your applications with gdb from vim, there is no
 need to open a gdb instance like other plugins do.
 Gdbfromvim relies on gdblib which spawns its own gdb instance.
